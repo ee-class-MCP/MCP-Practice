@@ -6,7 +6,13 @@ The Model Context Protocol (MCP) lets applications provide context to LLMs in a 
 - MCP Client: Handle the communication between the host & server.
 - MCP Server: Expose tools & data to Agent.
 ### Why we need it?
-![alt text](image.png)
+Without MCP, we need to write each program for each pair of App and Service.
+For example, here are 3 apps and 4 services, so we need to write 4 * 3 = 12 programs.<br>
+<img width="430" height="151" alt="image" src="https://github.com/user-attachments/assets/bc45fb81-149b-4523-9af0-88573ab6beec" />
+<br>
+With MCP, we just need to write the code for each App once, and for each Service once. Now we just need to write 7 codes.<br>
+<img width="436" height="152.5" alt="image" src="https://github.com/user-attachments/assets/e12d041c-cb50-4cee-858b-4868f4869250" />
+
 ## Comparison between Skill & MCP
 ### Skill
 Skill is a folder that tells agent how to do a specific work, and provides the SOP.
